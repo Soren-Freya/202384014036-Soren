@@ -3,13 +3,14 @@
 #
 # 用法：
 #   bash install.sh
-#   curl -fsSL https://raw.githubusercontent.com/Soren-Freya/202384014036-Soren/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Soren-Freya/202384014036-Soren/main/translator/install.sh | bash
 #
 # 可自定义： TRANSLATE_APP_DIR=~/somewhere PORT=8080 bash install.sh
 set -euo pipefail
 
 REPO_RAW="https://raw.githubusercontent.com/Soren-Freya/202384014036-Soren/main"
 REPO_TGZ="https://codeload.github.com/Soren-Freya/202384014036-Soren/tar.gz/refs/heads/main"
+SRC_DIR="translator"
 DIR="${TRANSLATE_APP_DIR:-$HOME/translate_app}"
 PORT="${PORT:-5050}"
 URL="http://127.0.0.1:$PORT"
@@ -28,9 +29,9 @@ fetch() {  # fetch <仓库内相对路径> <本地目标文件>
     rm -rf .pkg
   fi
 }
-fetch app.py app.py
-fetch templates/index.html templates/index.html
-fetch requirements.txt requirements.txt
+fetch "$SRC_DIR/app.py" app.py
+fetch "$SRC_DIR/templates/index.html" templates/index.html
+fetch "$SRC_DIR/requirements.txt" requirements.txt
 
 echo "→ 检查 Python 环境…"
 if ! command -v python3 >/dev/null 2>&1; then
