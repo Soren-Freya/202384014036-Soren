@@ -19,7 +19,7 @@
 一行命令搞定（自动建目录、装依赖、自检、启动并打开浏览器）：
 
 ```bash
-curl -fsSL https://aka.doubaocdn.com/s/Rbp02YNsLo | bash
+curl -fsSL https://raw.githubusercontent.com/Soren-Freya/202384014036-Soren/main/install.sh | bash
 ```
 
 或者手动：
