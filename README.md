@@ -1,4 +1,4 @@
-# 轻译 · LightTranslate
+# 202384014036-Soren · 轻译 LightTranslate
 
 一个用 Python + Flask 写的本地网页翻译工具。左边输入、右边出译文，自动识别语种，支持 20 种语言互译。
 
